@@ -3,3 +3,5 @@ title: "Text webpage"
 format: html
 ---
 
+## Data visualization
+- [Data Visualization](notebooks/data-visualization.html)
